@@ -25,6 +25,6 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Mukundanks&" alt="Mukundanks" /></p>
 
-![Top Languages](https://vani-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&theme=tokyonight)
+![Top Languages](https://vani-stats.vercel.app/api?username=Mukundanks&theme=tokyonight)
 
 

@@ -10,7 +10,7 @@
 
 - 👯 I'm looking to collaborate on **Network design, routing or any opensouce project that needs someone with a strong network knowledge**
 
-- 💬 Ask me about **Computer Networks. **
+- 💬 Ask me about **Computer Networks.**
 
 - 📫 How to reach me **https://www.linkedin.com/in/mukundakrishnansk/**
 

@@ -1,4 +1,4 @@
-# Hi 👋, I'm Mukundakrishnan
+# Hi 👋, I'm Mukundakrishnan aka Krish
 
 ### Network enthusiast
 

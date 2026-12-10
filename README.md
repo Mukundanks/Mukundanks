@@ -27,5 +27,5 @@
 
 ![Top Languages](https://vani-stats.vercel.app/api?username=Mukundanks&theme=tokyonight)
 
-[![Mukundanks' GitHub achievements](https://gitshine.com/card/Mukundanks?layout=achievements)](https://gitshine.com/achievements/Mukundanks)
+
 
